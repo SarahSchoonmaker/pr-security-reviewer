@@ -86,7 +86,5 @@ GitHub Actions runs the unit tests and fixture evaluation on push and pull reque
 - `tests/`: automated regression tests
 - `.github/workflows/tests.yml`: automated test workflow
 
-## Resume description (after reviewing and running the project)
 
-Developed a Python prototype for deterministic PR control checks covering change traceability, independent approvals, CI gate requirements, sensitive-action audit logging, and approved data destinations; implemented an advisory-only LLM adapter interface and evaluated 15 synthetic labeled PR scenarios, including prompt-injection cases.
 # pr-security-reviewer
