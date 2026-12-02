@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "pr-security-reviewer"
+version = "0.1.0"
+description = "Deterministic pull request IT control checks"
+requires-python = ">=3.10"
+[project.scripts]
+pr-review = "pr_security_reviewer.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

